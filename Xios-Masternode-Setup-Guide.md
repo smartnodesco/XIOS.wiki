@@ -39,8 +39,8 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 3.Create executable
 
-	`cd xios/src`
-	`sudo make -f makefile.unix`
+	cd xios/src
+	sudo make -f makefile.unix
  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 # Install XIOS Application on VPS
 1. Install Dependencies
