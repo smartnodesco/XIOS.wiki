@@ -29,15 +29,15 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 # Install XIOS Application on VPS
 
 
-1. Install Dependencies
+1.Install Dependencies
 
 libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-  dev autoconf autogen automake libtool
 
-2. Clone Repo
+2.Clone Repo
 
     git clone https://github.com/ButterRose/Xios.git xios
 
-3. Create executable
+3.Create executable
 	cd xios/src
 	sudo make -f makefile.unix
  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
