@@ -35,7 +35,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 2.Clone Repo
 
-    git clone https://github.com/ButterRose/Xios.git xios
+> git clone https://github.com/ButterRose/Xios.git xios
 
 3.Create executable
 
