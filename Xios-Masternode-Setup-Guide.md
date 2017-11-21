@@ -64,9 +64,9 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 .`/XIOSd getmininginfo`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-# 5.Generate The Private Key - (make sure to save it )
+# Generate The Private Key - (make sure to save it )
   
-Navigate to the folder with the XIOS executable 
+5.Navigate to the folder with the XIOS executable 
 		
 `cd xios/src`
 
