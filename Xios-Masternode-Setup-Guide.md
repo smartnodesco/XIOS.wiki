@@ -52,6 +52,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 2. Populate missing information in XIOS.conf file
 
 `rpcuser=<ANY user>`
+
 `rpcpassword=<ANY password>`
 
 3.Start XIOSd Application
