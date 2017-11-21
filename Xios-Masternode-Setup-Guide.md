@@ -7,13 +7,16 @@ Create Swap File.
       sudo fallocate -l 2G /swapfile
 
 2.Confirm creation of 2 GB Swap File
+
      ls -lh /swapfile
 
 
 3.Set Permissions on Swap File
+
      sudo chmod 600 /swapfile
 
 4.Enable the Swap File
+
      sudo mkswap /swapfile
      sudo swapon /swapfile
 
