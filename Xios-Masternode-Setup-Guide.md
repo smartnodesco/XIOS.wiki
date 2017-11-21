@@ -20,11 +20,11 @@
 
 5.Make Changes Permanent
 
-echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+`echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab`
 
 6.Confirm Changes
 
-free -h
+`free -h`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 # Install XIOS Application on VPS
 
