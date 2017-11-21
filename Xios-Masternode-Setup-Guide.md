@@ -61,7 +61,8 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 `./XIOSd -daemon	`
 
 4. Wait for Blockchain Sync
-	./XIOSd getmininginfo
+
+.`/XIOSd getmininginfo`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 # 5.Generate The Private Key - (make sure to save it )
   
@@ -72,7 +73,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 6.Stop the XIOS Application
 
-		./XIOSd stop
+		`./XIOSd stop`
 
 7.Update the XIOS Configuration File
 		sudo vi $HOME/.XIOS/XIOS.conf
