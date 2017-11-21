@@ -3,6 +3,7 @@
 Create Swap File. 
 
 1.Create a 2 GB Swap file
+
       sudo fallocate -l 2G /swapfile
 
 2.Confirm creation of 2 GB Swap File
