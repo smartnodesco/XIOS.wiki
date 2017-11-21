@@ -64,7 +64,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 .`/XIOSd getmininginfo`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-# Generate The Private Key - (make sure to save it )
+# Generate The Private Key - (make sure to save it)
   
 5.Navigate to the folder with the XIOS executable 
 		
@@ -105,3 +105,13 @@ Update the File as follows:
 `top`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
+Windows Wallet Configuration
+
+    rpcuser=randomuser
+    rpcpassword=randompassword
+    rpcallowip=127.0.0.1
+    listen=1
+    server=1
+    daemon=1
+    staking=0
+    logtimestamps=1
