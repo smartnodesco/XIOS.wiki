@@ -82,18 +82,18 @@ Navigate to the folder with the XIOS executable
 
 Update the File as follows:
 
-rpcuser=<ANY user>
-rpcpassword=<ANY password>
-rpcallowip=127.0.0.1
-listen=1
-server=1
-daemon=1
-staking=0
-logtimestamps=1
-port=
-masternode=1
-masternodeaddr= 
-masternodeprivkey= 
+    rpcuser=<ANY user>
+    rpcpassword=<ANY password>
+    rpcallowip=127.0.0.1
+    listen=1
+    server=1
+    daemon=1
+    staking=0
+    logtimestamps=1
+    port=
+    masternode=1
+    masternodeaddr= 
+    masternodeprivkey= 
 
 
 8.  Start XIOSd Application
