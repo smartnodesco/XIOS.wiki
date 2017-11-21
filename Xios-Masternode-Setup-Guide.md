@@ -2,18 +2,18 @@
  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 Create Swap File
 1.Create a 2 GB Swap file
- sudo fallocate -l 2G /swapfile
+      sudo fallocate -l 2G /swapfile
 
 2.Confirm creation of 2 GB Swap File
- ls -lh /swapfile
+     ls -lh /swapfile
 
 
 3.Set Permissions on Swap File
- sudo chmod 600 /swapfile
+     sudo chmod 600 /swapfile
 
 4.Enable the Swap File
- sudo mkswap /swapfile
- sudo swapon /swapfile
+     sudo mkswap /swapfile
+     sudo swapon /swapfile
 
 5.Make Changes Permanent
  echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
