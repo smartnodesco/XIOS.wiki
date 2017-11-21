@@ -1,6 +1,7 @@
  
  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 Create Swap File. 
+
 1.Create a 2 GB Swap file
       sudo fallocate -l 2G /swapfile
 
