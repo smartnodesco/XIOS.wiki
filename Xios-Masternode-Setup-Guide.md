@@ -101,6 +101,7 @@ Update the File as follows:
 `./XIOSd -daemon	`
 
 9. Confirm Application is Running
+
 `top`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
