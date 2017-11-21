@@ -105,7 +105,7 @@ Update the File as follows:
 `top`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-Windows Wallet Configuration
+# Windows Wallet Configuration
 
     rpcuser=randomuser
     rpcpassword=randompassword
