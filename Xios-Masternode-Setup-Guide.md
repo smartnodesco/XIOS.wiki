@@ -1,6 +1,4 @@
- 
- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-Create Swap File. 
+# Create Swap File
 
 1.Create a 2 GB Swap file
 
@@ -28,7 +26,7 @@ Create Swap File.
 
     free -h
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-Install Xios Application on VPS
+# Install XIOS Application on VPS
 
 
 1. Install Dependencies
@@ -43,7 +41,7 @@ libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiu
 	cd xios/src
 	sudo make -f makefile.unix
  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-Install Xios Application on VPS
+# Install XIOS Application on VPS
 1. Install Dependencies
 	libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool
 2. Clone Repo
@@ -56,7 +54,7 @@ Install Xios Application on VPS
 	cd xios/src
 	ls -a
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-Configure XIOS VPS Application
+# Configure XIOS VPS Application
 
 1. Create XIOS configuration file
 
@@ -75,18 +73,18 @@ sudo vi $HOME/.XIOS/XIOS.conf
 4. Wait for Blockchain Sync
 	./XIOSd getmininginfo
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-5.Generate The Private Key - (make sure to save it )
+# 5.Generate The Private Key - (make sure to save it )
   
 	Navigate to the folder with the XIOS executable 
 		cd xios/src
 
 		./XIOSd masternode genkey 
 
-6.Stop the Xios Application
+6.Stop the XIOS Application
 
 		./XIOSd stop
 
-7.Update the Xios Configuration File
+7.Update the XIOS Configuration File
 		sudo vi $HOME/.XIOS/XIOS.conf
 
 Update the File as follows
