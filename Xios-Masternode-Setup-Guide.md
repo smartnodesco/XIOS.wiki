@@ -68,9 +68,9 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
   
 Navigate to the folder with the XIOS executable 
 		
-cd xios/src
+`cd xios/src`
 
-./XIOSd masternode genkey 
+`./XIOSd masternode genkey `
 
 6.Stop the XIOS Application
 
@@ -98,9 +98,9 @@ Update the File as follows:
 
 8.  Start XIOSd Application
 
-	Start Xios executable
-	./XIOSd -daemon	
+`./XIOSd -daemon	`
+
 9. Confirm Application is Running
-	top
+`top`
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
