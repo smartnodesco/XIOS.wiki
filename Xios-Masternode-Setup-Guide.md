@@ -50,13 +50,13 @@ sudo vi $HOME/.XIOS/XIOS.conf
 
 2. Populate missing information in XIOS.conf file
 
-	rpcuser=<ANY user>
-	rpcpassword=<ANY password>
+`rpcuser=<ANY user>`
+`rpcpassword=<ANY password>`
 
 3.Start XIOSd Application
 
 	 
-	./XIOSd -daemon	
+`./XIOSd -daemon	`
 
 4. Wait for Blockchain Sync
 	./XIOSd getmininginfo
