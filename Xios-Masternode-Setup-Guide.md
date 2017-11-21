@@ -46,7 +46,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 1. Create XIOS configuration file
 
-sudo vi $HOME/.XIOS/XIOS.conf
+`sudo vi $HOME/.XIOS/XIOS.conf`
 
 2. Populate missing information in XIOS.conf file
 
