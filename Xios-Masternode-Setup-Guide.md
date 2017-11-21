@@ -40,8 +40,7 @@ libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiu
     git clone https://github.com/ButterRose/Xios.git xios
 
 3. Create executable
-	
-        cd xios/src
+	cd xios/src
 	sudo make -f makefile.unix
  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 Install Xios Application on VPS
