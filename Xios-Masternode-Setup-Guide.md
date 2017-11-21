@@ -42,7 +42,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 	cd xios/src
 	sudo make -f makefile.unix
   _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-# Configure XIOS VPS Application
+##  Configure XIOS VPS Application
 
 1. Create XIOS configuration file
 
@@ -55,7 +55,7 @@ sudo vi $HOME/.XIOS/XIOS.conf
 
 3.Start XIOSd Application
 
-	Start Xios executable
+	 
 	./XIOSd -daemon	
 
 4. Wait for Blockchain Sync
