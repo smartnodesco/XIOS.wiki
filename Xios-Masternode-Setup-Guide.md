@@ -37,6 +37,10 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 `git clone https://github.com/ButterRose/Xios.git xios`
 
+If the primary git hub repo is down, use the following secondary option:
+
+`git clone https://github.com/davembg/xios`
+
 3.Create executable
 
 `cd xios/src`
