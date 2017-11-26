@@ -51,7 +51,10 @@ If the primary git hub repo is down, use the following secondary option:
 
 1. Create XIOS configuration file
 
-`sudo vi $HOME/.XIOS/XIOS.conf`
+`cd
+mkdir .XIOS1
+cd .XIOS1
+vi XIOS.conf`
 
 2. Populate missing information in XIOS.conf file
 
