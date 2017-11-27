@@ -1,3 +1,5 @@
+# Accompanying Video Tutorial @ https://www.youtube.com/playlist?list=PLlcdv7K4hW23LPSFm1B3HbbNxBh5XzVEU
+
 # Create Swap File
 
 1.Create a 2 GB Swap file
