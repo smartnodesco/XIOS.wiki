@@ -146,8 +146,10 @@ Adding Additional Masternodes to your Linux VPS
 
 	copy the XIOSd application to the all user directory
 		
-sudo cp XIOSd /usr/local/bin
+                     sudo cp XIOSd /usr/local/bin
+
 	confirm the file has been copied successfully
+
  		cd /usr/local/bin
 		ls -a
 
