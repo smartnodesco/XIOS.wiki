@@ -158,7 +158,7 @@ You can now run all the masternode commands from the root directory.
 2. Create Masternode Configuration 
 	Launch the Editor from the root
 	
-        `vi .XIOS1/XIOS.conf`
+        vi .XIOS1/XIOS.conf
 
 Update the configuration file with the following information:
 
