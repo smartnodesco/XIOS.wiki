@@ -127,3 +127,86 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
     daemon=1
     staking=0
     logtimestamps=1
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Adding Additional Masternodes to your Linux VPS
+
+1. Create a folder for the masternode
+	make sure you are at the root of the server 
+
+			 cd 
+			 mkdir .XIOS1
+
+
+
+
+2. Copy XIOSd Application file to usr/local/bin
+
+	go to xios/src folder
+		cd xios/src
+
+	copy the XIOSd application to the all user directory
+		
+sudo cp XIOSd /usr/local/bin
+	confirm the file has been copied successfully
+ 		cd /usr/local/bin
+		ls -a
+
+You can now run all the masternode commands from the root directory.
+
+
+
+2. Create Masternode Configuration 
+	Launch the Editor from the root
+	vi .XIOS1/XIOS.conf
+
+Update the configuration file with the following information:
+rpcuser=<ANY user>
+rpcpassword=<ANY password>
+rpcallowip=127.0.0.1
+rpcport=4500
+listen=1
+server=1
+daemon=1
+staking=0
+logtimestamps=1
+port=9001
+
+
+3. Start the Xios Application
+
+	`XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf -daemon`
+
+4. Wait for Blockchain Sync
+
+	`XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf getmininginfo`
+
+5. Generate The Private Key (make sure to save it)!
+
+	`XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf masternode genkey`
+
+			 
+
+6. Update the configuration file
+			Launch the Editor from the root
+			
+                        `vi .XIOS1/XIOS.conf`
+
+Add:
+masternode=1
+masternodeaddr=45.32.210.208:9001
+masternodeprivkey=5PoZdJ9NTpFF6aFaRaZvRCv59W52Y3zhQjmrXyMkyUtrv8r3v1r
+
+7. Restart the Service
+				XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf stop
+				XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf -daemon
+
+		
+
+
+
+
+
+
+
+
+
