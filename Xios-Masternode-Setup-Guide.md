@@ -191,7 +191,7 @@ Update the configuration file with the following information:
 
 6. Update the configuration file
 
-			Launch the Editor from the root
+	Launch the Editor from the root
 			
                         vi .XIOS1/XIOS.conf
 
