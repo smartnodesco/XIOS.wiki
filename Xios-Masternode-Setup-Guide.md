@@ -157,19 +157,21 @@ You can now run all the masternode commands from the root directory.
 
 2. Create Masternode Configuration 
 	Launch the Editor from the root
-	vi .XIOS1/XIOS.conf
+	
+        `vi .XIOS1/XIOS.conf`
 
 Update the configuration file with the following information:
-rpcuser=<ANY user>
-rpcpassword=<ANY password>
-rpcallowip=127.0.0.1
-rpcport=4500
-listen=1
-server=1
-daemon=1
-staking=0
-logtimestamps=1
-port=9001
+
+`rpcuser=<ANY user>`
+`rpcpassword=<ANY password>`
+`rpcallowip=127.0.0.1`
+`rpcport=4500`
+`listen=1`
+`server=1`
+`daemon=1`
+`staking=0`
+`logtimestamps=1`
+`port=9001`
 
 
 3. Start the Xios Application
@@ -192,13 +194,14 @@ port=9001
                         `vi .XIOS1/XIOS.conf`
 
 Add:
-masternode=1
-masternodeaddr=45.32.210.208:9001
-masternodeprivkey=5PoZdJ9NTpFF6aFaRaZvRCv59W52Y3zhQjmrXyMkyUtrv8r3v1r
+
+                         `masternode=1`
+                         `masternodeaddr=`
+                         `masternodeprivkey= `
 
 7. Restart the Service
-				XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf stop
-				XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf -daemon
+				`XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf stop`
+				`XIOSd -datadir=/root/.XIOS1 -config=/root/.XIOS1/XIOS.conf -daemon`
 
 		
 
