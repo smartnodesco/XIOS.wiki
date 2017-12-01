@@ -18,6 +18,7 @@
 4.Enable the Swap File
 
 `sudo mkswap /swapfile`
+
 `sudo swapon /swapfile`
 
 5.Make Changes Permanent
